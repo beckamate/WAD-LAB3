@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Matende Rebeka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Matende Rebeka 🌸</h1>
+        <p>Fun, Energetic, and Passionate About Tech 💖</p>
+        <button id="theme-toggle">Toggle Light/Dark 🌙</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-me.html" class="active">About Me</a></li>
+            <li><a href="hire-me.html">Hire Me</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="flex-container">
+        <img src="images\IMG-556.JPG" alt="Profile Picture">
+        <p>
+            Hi! I’m Matende Rebeka, 23 years old and a second-year Informatics student at NUST. 
+            I am cheerful, approachable, and love exploring technology and creativity. 
+            I enjoy coding, photography, drawing, and trying new desserts. 
+            I aim to combine my technical skills with creativity to make interactive, functional, 
+            and visually appealing web applications. I am always eager to learn and grow professionally.
+        </p>
+    </section>
+
+    <section id="hobbies">
+        <h2>My Hobbies 🌸</h2>
+        <ul>
+            <li>Reading novels 📖</li>
+            <li>Coding projects 💻</li>
+            <li>Travelling 🌍</li>
+            <li>Photography & Drawing 🎨</li>
+            <li>Gym & Fitness 🏋️‍♀️</li>
+            <li>Trying desserts 🍰</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me 💌</h2>
+        <p>Email: <a href="mailto:matenderebeka@email.com">rebekamatende@gmail.com</a></p>
+        <p>Instagram: <a href="#">@Becka-mate</a></p>
+        <p>LinkedIn: <a href="#">Matende Rebeka</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Matende Rebeka 🌸</p>
+    </footer>
+
+    <script>
+        const toggleButton = document.getElementById('theme-toggle');
+        toggleButton.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+        });
+    </script>
+</body>
+</html>

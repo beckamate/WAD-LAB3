@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Matende Rebeka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gallery 🌸</h1>
+        <p>Snapshots of My Life & Creativity 💖</p>
+        <button id="theme-toggle">Toggle Light/Dark 🌙</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-me.html">About Me</a></li>
+            <li><a href="hire-me.html">Hire Me</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <section id="gallery" class="gallery-container">
+        <figure>
+            <img src="images\IMG-98.JPG" alt="Art Sketch">
+            <figcaption>My favorite art sketch 🎨</figcaption>
+        </figure>
+        <figure>
+            <img src="images\IMG_0441.jpg" alt="A PICYURE I LOVE">
+            <figcaption>A PICTURE I LOVE 🌸</figcaption>
+        </figure>
+        <figure>
+            <img src="images\IMG_0479.jpg" alt="Birthday Photo">
+            <figcaption>Birthday memories 🎂</figcaption>
+        </figure>
+        <figure>
+            <img src="images\IMG-209.jpg" alt="ALL EYES ON ME">
+            <figcaption>ALL EYES ON ME 🌍</figcaption>
+        </figure>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Matende Rebeka 🌸</p>
+    </footer>
+
+    <script>
+        const toggleButton = document.getElementById('theme-toggle');
+        toggleButton.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+        });
+    </script>
+</body>
+</html>
